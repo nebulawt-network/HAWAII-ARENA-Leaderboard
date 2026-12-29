@@ -373,6 +373,40 @@
    "ttl": "",
    "team": "",
    "updated": 1798545628092
+  },
+  "pmy8no5ar": {
+   "name": "PENGIN",
+   "qpro": "images/my8no3wfo0b0.png",
+   "iidx": "****-****",
+   "area": "アメリカ",
+   "cls": "—",
+   "dan": 0,
+   "radar": 0,
+   "axes": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "insp": true,
+   "indp": false,
+   "spcls": "—",
+   "spdan": 0,
+   "spradar": 123.07,
+   "spaxes": [
+    31.92,
+    16.21,
+    31.88,
+    14.2,
+    25.51,
+    3.35
+   ],
+   "spttl": "",
+   "ttl": "",
+   "team": "",
+   "updated": 1798545696726
   }
  },
  "badges": {

@@ -712,15 +712,13 @@
    "updated": 1798573013490
   },
   "pmy93xodl1": {
-   "qpro": "",
-   "cls": "—",
-   "spcls": "—",
-   "dan": 0,
-   "spdan": 13,
-   "radar": 0,
-   "spradar": 244.15,
    "name": "AH",
+   "qpro": "images/my940sp3862j.png",
+   "iidx": "****-****",
    "area": "アメリカ",
+   "cls": "—",
+   "dan": 0,
+   "radar": 0,
    "axes": [
     0,
     0,
@@ -729,6 +727,11 @@
     0,
     0
    ],
+   "insp": true,
+   "indp": false,
+   "spcls": "—",
+   "spdan": 13,
+   "spradar": 244.15,
    "spaxes": [
     65.21,
     68.44,
@@ -737,10 +740,10 @@
     33.77,
     3.98
    ],
-   "insp": true,
-   "indp": false,
-   "iidx": "****-****",
-   "updated": 1798573015214
+   "spttl": "",
+   "ttl": "",
+   "team": "",
+   "updated": 1798573162473
   }
  },
  "badges": {

@@ -1032,6 +1032,40 @@
    "ttl": "",
    "team": "",
    "updated": 1798573511932
+  },
+  "pmy949tfx": {
+   "name": "REALLE",
+   "qpro": "",
+   "iidx": "****-****",
+   "area": "オーストラリア",
+   "cls": "—",
+   "dan": 0,
+   "radar": 0,
+   "axes": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "insp": true,
+   "indp": false,
+   "spcls": "—",
+   "spdan": 0,
+   "spradar": 159.88,
+   "spaxes": [
+    33.21,
+    20.75,
+    33.14,
+    13.62,
+    47.57,
+    11.59
+   ],
+   "spttl": "",
+   "ttl": "",
+   "team": "",
+   "updated": 1798573581651
   }
  },
  "badges": {

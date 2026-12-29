@@ -871,6 +871,37 @@
    "indp": false,
    "iidx": "****-****",
    "updated": 1798573254562
+  },
+  "pmy942uhn3": {
+   "qpro": "",
+   "cls": "—",
+   "spcls": "—",
+   "dan": 0,
+   "spdan": 0,
+   "radar": 0,
+   "spradar": 10.59,
+   "name": "THISTL",
+   "area": "アメリカ",
+   "axes": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "spaxes": [
+    4.13,
+    1.18,
+    3.67,
+    0,
+    1.61,
+    0
+   ],
+   "insp": true,
+   "indp": false,
+   "iidx": "****-****",
+   "updated": 1798573256412
   }
  },
  "badges": {

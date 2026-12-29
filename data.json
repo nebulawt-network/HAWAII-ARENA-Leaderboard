@@ -237,6 +237,40 @@
    "ttl": "",
    "team": "",
    "updated": 1798545468830
+  },
+  "pmy8nk32v": {
+   "name": "RATTY",
+   "qpro": "images/my8nk1usbdl6.png",
+   "iidx": "****-****",
+   "area": "アメリカ",
+   "cls": "—",
+   "dan": 0,
+   "radar": 0,
+   "axes": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "insp": true,
+   "indp": false,
+   "spcls": "—",
+   "spdan": 0,
+   "spradar": 190.66,
+   "spaxes": [
+    47.19,
+    38.65,
+    48.71,
+    18.57,
+    29.72,
+    7.82
+   ],
+   "spttl": "",
+   "ttl": "",
+   "team": "",
+   "updated": 1798545507226
   }
  },
  "badges": {

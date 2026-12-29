@@ -1645,6 +1645,37 @@
    "indp": false,
    "iidx": "****-****",
    "updated": 1798574072441
+  },
+  "pmy94kdid7": {
+   "qpro": "",
+   "cls": "—",
+   "spcls": "—",
+   "dan": 0,
+   "spdan": 0,
+   "radar": 0,
+   "spradar": 52.12,
+   "name": "BBB",
+   "area": "アメリカ",
+   "axes": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "spaxes": [
+    17.47,
+    8.19,
+    16.71,
+    1.75,
+    6.14,
+    1.86
+   ],
+   "insp": true,
+   "indp": false,
+   "iidx": "****-****",
+   "updated": 1798574074223
   }
  },
  "badges": {

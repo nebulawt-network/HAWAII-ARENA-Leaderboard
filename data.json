@@ -1694,7 +1694,7 @@
     0
    ],
    "insp": true,
-   "indp": true,
+   "indp": false,
    "spcls": "—",
    "spdan": 8,
    "spradar": 259.41,
@@ -1709,7 +1709,7 @@
    "spttl": "",
    "ttl": "",
    "team": "",
-   "updated": 1798574125222
+   "updated": 1798574307515
   }
  },
  "badges": {

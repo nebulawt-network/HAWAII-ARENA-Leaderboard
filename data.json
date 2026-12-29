@@ -18,19 +18,21 @@
    "updated": 1798537114157
   },
   "pmy8fgvkw": {
+   "name": "KAZUUU",
+   "qpro": "images/b6886b34080c62d12f8673fad65e1890.png",
+   "iidx": "****-****",
    "area": "アメリカ (America)",
    "cls": "B4",
    "dan": 15,
-   "iidx": "****-****",
-   "indp": true,
-   "insp": false,
-   "name": "KAZUUU",
-   "qpro": "images/b6886b34080c62d12f8673fad65e1890.png",
    "radar": 485.83,
+   "insp": false,
+   "indp": true,
    "spcls": "—",
    "spdan": 18,
    "spradar": 742.33,
-   "updated": 1798531942328
+   "spttl": "",
+   "ttl": "ranker",
+   "updated": 1798537138402
   }
  },
  "badges": {

@@ -509,6 +509,40 @@
    "ttl": "",
    "team": "",
    "updated": 1798572217594
+  },
+  "pmy93h8kz": {
+   "name": "M.CAFE",
+   "qpro": "images/my93h7eqyxuo.png",
+   "iidx": "****-****",
+   "area": "東京都",
+   "cls": "—",
+   "dan": 0,
+   "radar": 0,
+   "axes": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "insp": true,
+   "indp": false,
+   "spcls": "—",
+   "spdan": 15,
+   "spradar": 490.92,
+   "spaxes": [
+    92.72,
+    96.74,
+    94.93,
+    118.79,
+    77.76,
+    9.98
+   ],
+   "spttl": "",
+   "ttl": "",
+   "team": "",
+   "updated": 1798572248247
   }
  },
  "badges": {

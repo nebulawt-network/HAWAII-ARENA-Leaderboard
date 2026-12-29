@@ -902,6 +902,37 @@
    "indp": false,
    "iidx": "****-****",
    "updated": 1798573256412
+  },
+  "pmy942vrl4": {
+   "qpro": "",
+   "cls": "—",
+   "spcls": "—",
+   "dan": 0,
+   "spdan": 0,
+   "radar": 0,
+   "spradar": 12,
+   "name": "TUNAZ!",
+   "area": "ニュージーランド",
+   "axes": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "spaxes": [
+    4.7,
+    1.01,
+    4.11,
+    0.61,
+    1.57,
+    0
+   ],
+   "insp": true,
+   "indp": false,
+   "iidx": "****-****",
+   "updated": 1798573258066
   }
  },
  "badges": {

@@ -85,7 +85,7 @@
     5.74
    ],
    "insp": true,
-   "indp": true,
+   "indp": false,
    "spcls": "—",
    "spdan": 17,
    "spradar": 667.12,
@@ -100,7 +100,7 @@
    "spttl": "",
    "ttl": "",
    "team": "",
-   "updated": 1798543257660
+   "updated": 1798543457968
   },
   "pmy8maqt2": {
    "name": "BADBAD",

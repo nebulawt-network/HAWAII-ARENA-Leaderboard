@@ -1298,6 +1298,40 @@
    "indp": false,
    "iidx": "****-****",
    "updated": 1798573861630
+  },
+  "pmy94gyiz": {
+   "name": "HOGANZ",
+   "qpro": "images/my94gx2y8ci6.png",
+   "iidx": "****-****",
+   "area": "アメリカ",
+   "cls": "—",
+   "dan": 0,
+   "radar": 0,
+   "axes": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "insp": true,
+   "indp": false,
+   "spcls": "—",
+   "spdan": 17,
+   "spradar": 858.45,
+   "spaxes": [
+    140.44,
+    142.48,
+    138.71,
+    161.44,
+    154.01,
+    121.37
+   ],
+   "spttl": "",
+   "ttl": "",
+   "team": "",
+   "updated": 1798573914835
   }
  },
  "badges": {

@@ -613,15 +613,13 @@
    "updated": 1798572341964
   },
   "pmy93w1sy0": {
-   "qpro": "",
-   "cls": "—",
-   "spcls": "—",
-   "dan": 0,
-   "spdan": 0,
-   "radar": 0,
-   "spradar": 497.47,
    "name": "MIN",
+   "qpro": "images/my93wyq0p0k7.png",
+   "iidx": "****-****",
    "area": "アメリカ",
+   "cls": "—",
+   "dan": 0,
+   "radar": 0,
    "axes": [
     0,
     0,
@@ -630,6 +628,11 @@
     0,
     0
    ],
+   "insp": true,
+   "indp": false,
+   "spcls": "—",
+   "spdan": 0,
+   "spradar": 497.47,
    "spaxes": [
     112.78,
     113.83,
@@ -638,10 +641,10 @@
     89.26,
     29.07
    ],
-   "insp": true,
-   "indp": false,
-   "iidx": "****-****",
-   "updated": 1798572939306
+   "spttl": "",
+   "ttl": "",
+   "team": "",
+   "updated": 1798572983466
   },
   "pmy93w3hr1": {
    "qpro": "",

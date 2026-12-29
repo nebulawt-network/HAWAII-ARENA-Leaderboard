@@ -271,6 +271,40 @@
    "ttl": "",
    "team": "",
    "updated": 1798544230931
+  },
+  "pmy8mt5jx": {
+   "name": "MSKII",
+   "qpro": "",
+   "iidx": "****-****",
+   "area": "アメリカ",
+   "cls": "—",
+   "dan": 0,
+   "radar": 0,
+   "axes": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "insp": true,
+   "indp": false,
+   "spcls": "—",
+   "spdan": 0,
+   "spradar": 0.98,
+   "spaxes": [
+    0.41,
+    0,
+    0.37,
+    0,
+    0.2,
+    0
+   ],
+   "spttl": "",
+   "ttl": "",
+   "team": "",
+   "updated": 1798544250718
   }
  },
  "badges": {

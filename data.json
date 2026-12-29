@@ -1202,6 +1202,40 @@
    "ttl": "",
    "team": "",
    "updated": 1798573760076
+  },
+  "pmy94epoc": {
+   "name": "TOSHI",
+   "qpro": "images/my94eo4vsxnf.png",
+   "iidx": "****-****",
+   "area": "アメリカ",
+   "cls": "—",
+   "dan": 0,
+   "radar": 0,
+   "axes": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "insp": true,
+   "indp": false,
+   "spcls": "—",
+   "spdan": 0,
+   "spradar": 230.49,
+   "spaxes": [
+    57.27,
+    44.63,
+    52.67,
+    32.83,
+    40.37,
+    2.72
+   ],
+   "spttl": "",
+   "ttl": "",
+   "team": "",
+   "updated": 1798573810052
   }
  },
  "badges": {

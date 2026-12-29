@@ -305,6 +305,40 @@
    "ttl": "",
    "team": "",
    "updated": 1798545540840
+  },
+  "pmy8nldh2": {
+   "name": "GEOOOO",
+   "qpro": "images/my8nlc69waem.png",
+   "iidx": "****-****",
+   "area": "和歌山県",
+   "cls": "—",
+   "dan": 11,
+   "radar": 344.76,
+   "axes": [
+    56.27,
+    56.87,
+    57.17,
+    46.18,
+    94.82,
+    33.45
+   ],
+   "insp": true,
+   "indp": true,
+   "spcls": "—",
+   "spdan": 0,
+   "spradar": 150.09,
+   "spaxes": [
+    40.15,
+    25.6,
+    40.06,
+    8.22,
+    28.97,
+    7.09
+   ],
+   "spttl": "secret",
+   "ttl": "secret",
+   "team": "",
+   "updated": 1798545567352
   }
  },
  "badges": {

@@ -67,40 +67,6 @@
    "ttl": "ranker",
    "team": "",
    "updated": 1798544181076
-  },
-  "pmy8mpcnm": {
-   "name": "BBB",
-   "qpro": "",
-   "iidx": "****-****",
-   "area": "アメリカ",
-   "cls": "—",
-   "dan": 0,
-   "radar": 0,
-   "axes": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "insp": true,
-   "indp": false,
-   "spcls": "—",
-   "spdan": 0,
-   "spradar": 52.12,
-   "spaxes": [
-    17.47,
-    8.19,
-    16.71,
-    1.75,
-    6.14,
-    1.86
-   ],
-   "spttl": "",
-   "ttl": "",
-   "team": "",
-   "updated": 1798544079849
   }
  },
  "badges": {

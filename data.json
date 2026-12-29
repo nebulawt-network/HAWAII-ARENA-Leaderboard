@@ -809,6 +809,37 @@
    "indp": false,
    "iidx": "****-****",
    "updated": 1798573250834
+  },
+  "pmy942ru41": {
+   "qpro": "",
+   "cls": "—",
+   "spcls": "—",
+   "dan": 0,
+   "spdan": 0,
+   "radar": 0,
+   "spradar": 113.13,
+   "name": "NACHO",
+   "area": "アメリカ",
+   "axes": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "spaxes": [
+    32.89,
+    17.46,
+    29.61,
+    10.15,
+    21.27,
+    1.75
+   ],
+   "insp": true,
+   "indp": false,
+   "iidx": "****-****",
+   "updated": 1798573252977
   }
  },
  "badges": {

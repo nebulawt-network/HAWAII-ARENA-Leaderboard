@@ -675,15 +675,13 @@
    "updated": 1798572941492
   },
   "pmy93w4xj2": {
-   "qpro": "",
-   "cls": "—",
-   "spcls": "B1",
-   "dan": 8,
-   "spdan": 16,
-   "radar": 73.57,
-   "spradar": 628.79,
    "name": "KEFRA",
+   "qpro": "images/my93wfruik0r.png",
+   "iidx": "****-****",
    "area": "新潟県",
+   "cls": "—",
+   "dan": 8,
+   "radar": 73.57,
    "axes": [
     25.04,
     6.17,
@@ -692,6 +690,11 @@
     18.27,
     0
    ],
+   "insp": true,
+   "indp": true,
+   "spcls": "B1",
+   "spdan": 16,
+   "spradar": 628.79,
    "spaxes": [
     104.02,
     113.77,
@@ -700,10 +703,10 @@
     99.24,
     100.83
    ],
-   "insp": true,
-   "indp": true,
-   "iidx": "****-****",
-   "updated": 1798572943357
+   "spttl": "",
+   "ttl": "",
+   "team": "",
+   "updated": 1798572958842
   }
  },
  "badges": {

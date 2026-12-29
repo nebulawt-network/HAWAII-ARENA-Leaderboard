@@ -441,6 +441,40 @@
    "ttl": "",
    "team": "",
    "updated": 1798545715566
+  },
+  "pmy93g3ce": {
+   "name": "PEARLZ",
+   "qpro": "images/my93g1vc1t21.png",
+   "iidx": "****-****",
+   "area": "北海道",
+   "cls": "—",
+   "dan": 0,
+   "radar": 0,
+   "axes": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "insp": true,
+   "indp": false,
+   "spcls": "—",
+   "spdan": 13,
+   "spradar": 393.13,
+   "spaxes": [
+    72.37,
+    80.13,
+    66.68,
+    63.35,
+    76.76,
+    33.84
+   ],
+   "spttl": "",
+   "ttl": "",
+   "team": "",
+   "updated": 1798572194802
   }
  },
  "badges": {

@@ -1,39 +1,5 @@
 {
  "players": {
-  "pmy8fgvkw": {
-   "name": "RAISHU",
-   "qpro": "images/b6886b34080c62d12f8673fad65e1890.png",
-   "iidx": "****-****",
-   "area": "インドネシア",
-   "cls": "—",
-   "dan": 0,
-   "radar": 0,
-   "axes": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "insp": false,
-   "indp": true,
-   "spcls": "—",
-   "spdan": 0,
-   "spradar": 262.21,
-   "spaxes": [
-    55.16,
-    50.83,
-    49.35,
-    23.4,
-    56.83,
-    26.64
-   ],
-   "spttl": "",
-   "ttl": "ranker",
-   "team": "",
-   "updated": 1798544502080
-  },
   "pmy8mxevs": {
    "name": "BADBAD",
    "qpro": "",

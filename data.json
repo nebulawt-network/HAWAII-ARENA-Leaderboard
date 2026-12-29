@@ -1,0 +1,153 @@
+{
+ "players": {
+  "pmy8dtxab": {
+   "area": "埼玉県 (Saitama)",
+   "cls": "B3",
+   "dan": 14,
+   "iidx": "****-****",
+   "indp": true,
+   "insp": true,
+   "name": "JEKKA!",
+   "qpro": "images/6cbc616c6d626cf37ec773a15d8372be.png",
+   "radar": 605.92,
+   "spcls": "A5",
+   "spdan": 18,
+   "spradar": 804.23,
+   "updated": 1798529170349
+  },
+  "pmy8fgvkw": {
+   "area": "アメリカ (America)",
+   "cls": "B4",
+   "dan": 15,
+   "iidx": "****-****",
+   "indp": true,
+   "insp": false,
+   "name": "KAZUUU",
+   "qpro": "images/b6886b34080c62d12f8673fad65e1890.png",
+   "radar": 485.83,
+   "spcls": "—",
+   "spdan": 18,
+   "spradar": 742.33,
+   "updated": 1798531942328
+  }
+ },
+ "badges": {
+  "A1": {
+   "asset": "images/cc9577a06a33e6ff42e04b810e7f1295.png"
+  },
+  "A2": {
+   "asset": "images/6c48912820a4244082e0673c03bd784f.png"
+  },
+  "A3": {
+   "asset": "images/a68e080223d6c9bff6d45bbcc847737f.png"
+  },
+  "A4": {
+   "asset": "images/be6605f42939039997111826878d6ed1.png"
+  },
+  "A5": {
+   "asset": "images/122ab8569aca888735a7d5b390389546.png"
+  },
+  "B1": {
+   "asset": "images/742ede491f407bad7c859d513f5a269e.png"
+  },
+  "B2": {
+   "asset": "images/ea334b29a139434f1a1b3fe76bb45e8a.png"
+  },
+  "B3": {
+   "asset": "images/a62c38edcc2769a6a195c7a492cc3ef2.png"
+  },
+  "B4": {
+   "asset": "images/2fe9bde1e0c1d859f5b850a08e2e4d6f.png"
+  },
+  "B5": {
+   "asset": "images/5b3e2ab1eb7a2bfcbfdc097865bd40ba.png"
+  },
+  "C1": {
+   "asset": "images/7df48629fdbb22e3f755043bf3f1c413.png"
+  },
+  "C2": {
+   "asset": "images/e9e9fa12549f8b4c7cea3d2fdd5ce66c.png"
+  },
+  "C3": {
+   "asset": "images/e9469b9c8d7cab021a0ba7d2c6d834a7.png"
+  },
+  "C4": {
+   "asset": "images/914f1db8c44e9db3bb88e340cceac7bb.png"
+  },
+  "C5": {
+   "asset": "images/cedd6318c3d76732d70e3c636b93872e.png"
+  },
+  "D1": {
+   "asset": "images/65892f369e209a1ac4bbbaff2e7b39bf.png"
+  },
+  "D2": {
+   "asset": "images/70cb4c73cf83d0d8df4cbb7d0f320d4f.png"
+  },
+  "D3": {
+   "asset": "images/6d2f86e8b7c1239d125347075b6b74d7.png"
+  },
+  "D4": {
+   "asset": "images/1308b5c6aca073c3ae11f23571321839.png"
+  },
+  "D5": {
+   "asset": "images/880b0e26a621e4809e9340273cc0164f.png"
+  },
+  "d1": {
+   "asset": "images/6aa6ea063a3a45ffff489286b11bab6f.png"
+  },
+  "d10": {
+   "asset": "images/6e2089b129696f082aad69810bddd8d4.png"
+  },
+  "d11": {
+   "asset": "images/8bf712f28f649447cd7915eddc74da5a.png"
+  },
+  "d12": {
+   "asset": "images/2f2a8558dc7e55cfe25e4ae145aa31bd.png"
+  },
+  "d13": {
+   "asset": "images/6f6f647ad3605fd45e807f5d529bbb1a.png"
+  },
+  "d14": {
+   "asset": "images/364b72e75fd6ff9e4fa1bf0228ff17bc.png"
+  },
+  "d15": {
+   "asset": "images/e7b38736c3f13af2cac97df364f938ee.png"
+  },
+  "d16": {
+   "asset": "images/f71fd82064cf2690503aae6e3ab9c14a.png"
+  },
+  "d17": {
+   "asset": "images/36dd9ba1665fa76d0869605d13224b5a.png"
+  },
+  "d18": {
+   "asset": "images/48f458ca893660fae8fa830ce328dcee.png"
+  },
+  "d19": {
+   "asset": "images/5eb1661b77d0400357852513693f1e78.png"
+  },
+  "d2": {
+   "asset": "images/4183b82a9fe759b24524de9fdc0cecf2.png"
+  },
+  "d3": {
+   "asset": "images/bcf6b5ab3734aad5221b96644d1d256c.png"
+  },
+  "d4": {
+   "asset": "images/b8d6f8a7532f5de7db73de9cccc4fdf2.png"
+  },
+  "d5": {
+   "asset": "images/5a354685933f25bfbca657cc072e766e.png"
+  },
+  "d6": {
+   "asset": "images/5050cf4e758d1835f88ea36596d491d7.png"
+  },
+  "d7": {
+   "asset": "images/40376c395b88af92067bb32d9e3c4100.png"
+  },
+  "d9": {
+   "asset": "images/610a9ca9837e98faf0df01cd627e38e0.png"
+  },
+  "header": {
+   "asset": "images/750a2c784d2e4cdc803cc9080949b37a.png"
+  }
+ }
+}

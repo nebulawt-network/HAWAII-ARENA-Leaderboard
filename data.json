@@ -744,6 +744,40 @@
    "ttl": "",
    "team": "",
    "updated": 1798573162473
+  },
+  "pmy941cmd": {
+   "name": "KRAZY",
+   "qpro": "",
+   "iidx": "****-****",
+   "area": "アメリカ",
+   "cls": "—",
+   "dan": 0,
+   "radar": 0,
+   "axes": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "insp": true,
+   "indp": false,
+   "spcls": "—",
+   "spdan": 0,
+   "spradar": 5.39,
+   "spaxes": [
+    2.3,
+    0,
+    2.41,
+    0,
+    0.68,
+    0
+   ],
+   "spttl": "",
+   "ttl": "",
+   "team": "",
+   "updated": 1798573186602
   }
  },
  "badges": {

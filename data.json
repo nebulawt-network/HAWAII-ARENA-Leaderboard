@@ -71,8 +71,8 @@
   "pmy8m7vb0": {
    "name": "HALP.",
    "qpro": "images/my8m7u3ip59g.png",
-   "iidx": "HIDDEN",
-   "area": "アメリカ (America)",
+   "iidx": "****-****",
+   "area": "アメリカ",
    "cls": "—",
    "dan": 0,
    "radar": 262.64,
@@ -100,7 +100,7 @@
    "spttl": "",
    "ttl": "",
    "team": "",
-   "updated": 1798543457968
+   "updated": 1798544163437
   },
   "pmy8maqt2": {
    "name": "BADBAD",

@@ -94,6 +94,8 @@ li{grid-template-columns:64px 104px 1fr auto;gap:20px;padding:14px 24px}
 .plot .nodata{left:50%;top:40.2%;width:66%;height:auto;transform:translate(-50%,-50%)}
 .graph.empty .frame{filter:brightness(.4)}
 @media(min-width:900px){li{position:relative}.tools{position:absolute;right:14px;bottom:10px}}
+.unranked{font:700 1rem "Chakra Petch",sans-serif;color:var(--dim)}
+@media(min-width:900px){.unranked{font-size:1.5rem}.tabs{max-width:720px}}
 </style>
 <main>
 <div id="bwrap"><img id="banner" alt="Leaderboard header" style="display:block;width:100%;height:auto" hidden></div>
@@ -102,7 +104,7 @@ li{grid-template-columns:64px 104px 1fr auto;gap:20px;padding:14px 24px}
 <p>Rankings are manually added by Demi. This is just a dumb project i've made to kill time and also just to see all of the players in all of Hawaii. Rankings will be reset every version to have an "Unranked" identification. These rankings are EXCLUSIVELY for Konami's official network. "BMS" rankings will not be included on here.</p>
 <p id="updated" class="meta" hidden></p>
 <p id="status" role="status">Loading rankings…</p>
-<div class="tabs" role="group" aria-label="Play style"><button id="tsp" aria-pressed="false">SP (Single Play)</button><button id="tdp" aria-pressed="true">DP (Double Play)</button></div>
+<div class="tabs" role="group" aria-label="Play style"><button id="tsp" aria-pressed="false">SP (Single Play)</button><button id="tdp" aria-pressed="true">DP (Double Play)</button><button id="tun" aria-pressed="true">Show unranked</button></div>
 <ol id="board"></ol>
 <section style="margin-top:32px">
 <h2>FAQ</h2>
@@ -146,7 +148,8 @@ for(const x of ['cls','spcls'])CLS.slice().reverse().forEach(c=>$(x).add(new Opt
 for(const x of ['dan','spdan'])DAN.map((d,i)=>[i,i?d+' ('+EN[i]+')':d]).reverse().forEach(([i,t])=>$(x).add(new Option(t,i)));
 const TEAMS={apina:'APINA',gamepanic:'GAMEPANIC',gigo:'GiGO',leisureland:'Leisure Land',round1:'ROUND1',silkhat:'SILK HAT',taito:'TAITO',bms:'BMS'};
 for(const t in TEAMS)$('team').add(new Option(TEAMS[t],t));
-let mode='dp';
+let mode='dp',unranked=true;
+$('tun').onclick=()=>{unranked=!unranked;$('tun').setAttribute('aria-pressed',unranked);render()};
 for(const m of ['sp','dp'])$('t'+m).onclick=()=>{mode=m;for(const n of ['sp','dp'])$('t'+n).setAttribute('aria-pressed',n===m);render()};
 let db,assets,admin=false,players=[],ids={},badges={},editing=null,busy=false;
 const el=(tag,cls,text)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(text!=null)e.textContent=text;return e};
@@ -195,14 +198,15 @@ function render(){
   if(head)$('banner').src=encodeURI(head);
   $('banner').hidden=!head;document.querySelector('.cab').hidden=!!head;
   const view=p=>mode==='sp'?{cls:p.spcls||'—',dan:p.spdan||0,radar:p.spradar||0,axes:p.spaxes,ttl:p.spttl}:{cls:p.cls||'—',dan:p.dan||0,radar:p.radar||0,axes:p.axes,ttl:p.ttl};
-  const list=players.filter(p=>mode==='sp'?p.insp:p.indp!==false);
-  list.sort((x,y)=>{const a=view(x),b=view(y);return CLS.indexOf(b.cls)-CLS.indexOf(a.cls)||b.dan-a.dan||b.radar-a.radar});
+  const list=players.filter(p=>(mode==='sp'?p.insp:p.indp!==false)&&(unranked||view(p).cls!=='—'));
+  list.sort((x,y)=>{const a=view(x),b=view(y);// Arena class always wins. Unranked players are ordered by radar total alone.
+    return CLS.indexOf(b.cls)-CLS.indexOf(a.cls)||(a.cls==='—'?0:b.dan-a.dan)||b.radar-a.radar});
   $('board').replaceChildren(...list.map((p,i)=>{
     const v=view(p);
     const li=el('li'),img=el(p.qpro?'img':'div','q');
     if(p.qpro){img.src=encodeURI(p.qpro);img.alt='Qpro of '+p.name}
     const who=el('div','who'),info=el('div','info');who.append(info);info.append(el('div','name',p.name),el('div','meta',admin&&ids[p.id]?ids[p.id]+' (hidden from visitors)':p.iidx||''),el('div','meta',p.area||''));
-    const st=el('div','stats');st.append(rankMark(v.cls,v.cls,'cls '+v.cls[0]),rankMark('d'+v.dan,DAN[v.dan]||'—',''),el('div','meta',v.radar?'Radar '+Number(v.radar).toFixed(2):''));
+    const st=el('div','stats');st.append(v.cls==='—'?el('div','unranked','Unranked'):rankMark(v.cls,v.cls,'cls '+v.cls[0]),rankMark('d'+v.dan,DAN[v.dan]||'—',''),el('div','meta',v.radar?'Radar '+Number(v.radar).toFixed(2):''));
     const rank=el('div','rank',i+1);
     if(!i&&badges.crown)rank.prepend(pic('crown','crown','Crown'));
     if(TITLES[v.ttl])info.firstChild.after(badges[v.ttl]?pic(v.ttl,'title',TITLES[v.ttl]):el('div','meta',TITLES[v.ttl]));

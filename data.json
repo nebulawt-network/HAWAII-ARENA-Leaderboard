@@ -237,6 +237,40 @@
    "ttl": "",
    "team": "",
    "updated": 1798544209954
+  },
+  "pmy8msqa9": {
+   "name": "NACHO",
+   "qpro": "",
+   "iidx": "****-****",
+   "area": "アメリカ",
+   "cls": "—",
+   "dan": 0,
+   "radar": 0,
+   "axes": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "insp": true,
+   "indp": false,
+   "spcls": "—",
+   "spdan": 0,
+   "spradar": 113.13,
+   "spaxes": [
+    32.89,
+    17.46,
+    29.61,
+    10.15,
+    21.27,
+    1.75
+   ],
+   "spttl": "",
+   "ttl": "",
+   "team": "",
+   "updated": 1798544230931
   }
  },
  "badges": {

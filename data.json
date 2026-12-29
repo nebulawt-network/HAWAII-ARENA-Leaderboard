@@ -646,40 +646,6 @@
    "team": "",
    "updated": 1798572983466
   },
-  "pmy93w3hr1": {
-   "name": "KRAZY",
-   "qpro": "images/my93ygnbgnmm.png",
-   "iidx": "****-****",
-   "area": "アメリカ",
-   "cls": "—",
-   "dan": 0,
-   "radar": 0,
-   "axes": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "insp": true,
-   "indp": false,
-   "spcls": "—",
-   "spdan": 0,
-   "spradar": 5.39,
-   "spaxes": [
-    2.3,
-    0,
-    2.41,
-    0,
-    0.68,
-    0
-   ],
-   "spttl": "",
-   "ttl": "",
-   "team": "",
-   "updated": 1798573053543
-  },
   "pmy93w4xj2": {
    "name": "KEFRA",
    "qpro": "images/my93wfruik0r.png",

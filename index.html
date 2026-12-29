@@ -96,6 +96,11 @@ li{grid-template-columns:64px 104px 1fr auto;gap:20px;padding:14px 24px}
 @media(min-width:900px){li{position:relative}.tools{position:absolute;right:14px;bottom:10px}}
 .unranked{font:700 1rem "Chakra Petch",sans-serif;color:var(--dim)}
 @media(min-width:900px){.unranked{font-size:1.5rem}.tabs{max-width:720px}}
+.rowbtn{grid-column:1/-1;display:flex;gap:12px;align-items:center;width:100%;min-width:0;background:none;border:0;padding:6px 4px;text-align:left}
+.rowbtn .pos{min-width:3ch;font:600 1rem "Chakra Petch",sans-serif}.rowbtn .short{flex:1;min-width:0;font-weight:700;overflow-wrap:anywhere}
+.rowbtn::after{content:"▸";color:var(--dim)}.rowbtn[aria-expanded=true]::after{content:"▾"}
+li.mini.closed{display:block;padding:0 12px;margin-bottom:4px;clip-path:none}
+li.mini.closed>:not(.rowbtn){display:none}
 </style>
 <main>
 <div id="bwrap"><img id="banner" alt="Leaderboard header" style="display:block;width:100%;height:auto" hidden></div>
@@ -149,6 +154,7 @@ for(const x of ['dan','spdan'])DAN.map((d,i)=>[i,i?d+' ('+EN[i]+')':d]).reverse(
 const TEAMS={apina:'APINA',gamepanic:'GAMEPANIC',gigo:'GiGO',leisureland:'Leisure Land',round1:'ROUND1',silkhat:'SILK HAT',taito:'TAITO',bms:'BMS'};
 for(const t in TEAMS)$('team').add(new Option(TEAMS[t],t));
 let mode='dp',unranked=true;
+const opened=new Set();
 $('tun').onclick=()=>{unranked=!unranked;$('tun').setAttribute('aria-pressed',unranked);render()};
 for(const m of ['sp','dp'])$('t'+m).onclick=()=>{mode=m;for(const n of ['sp','dp'])$('t'+n).setAttribute('aria-pressed',n===m);render()};
 let db,assets,admin=false,players=[],ids={},badges={},editing=null,busy=false;
@@ -204,7 +210,7 @@ function render(){
     return CLS.indexOf(b.cls)-CLS.indexOf(a.cls)||(a.cls==='—'?0:b.dan-a.dan)||b.radar-a.radar});
   $('board').replaceChildren(...list.map((p,i)=>{
     const v=view(p);
-    const li=el('li'),img=el('img','q');img.src=DEFAULT_QPRO;img.alt='Default Qpro';
+    const li=el('li'),img=el('img','q');img.loading='lazy';img.src=DEFAULT_QPRO;img.alt='Default Qpro';
     if(p.qpro){img.src=encodeURI(p.qpro);img.alt='Qpro of '+p.name}
     const who=el('div','who'),info=el('div','info');who.append(info);info.append(el('div','name',p.name),el('div','meta',admin&&ids[p.id]?ids[p.id]+' (hidden from visitors)':p.iidx||''),el('div','meta',p.area||''));
     const st=el('div','stats');st.append(v.cls==='—'?el('div','unranked','Unranked'):rankMark(v.cls,v.cls,'cls '+v.cls[0]),rankMark('d'+v.dan,DAN[v.dan]||'—',''),el('div','meta',v.radar?'Radar '+Number(v.radar).toFixed(2):''));
@@ -226,6 +232,14 @@ function render(){
         try{await db.doc('private/'+p.id).delete();await db.doc('players/'+p.id).delete();if(editing===p.id)reset()}catch(e){$('msg').textContent='Couldn’t remove the player. Try again.'}
       };
       t.append(ed,rm);li.append(t);
+    }
+    // Places 11 and below start as a one-line row that opens the full banner.
+    if(i>=10){
+      const bar=el('button','rowbtn');
+      bar.append(el('span','pos',i+1),el('span','short',p.name),el('span',v.cls[0],v.cls==='—'?'Unranked':v.cls));
+      const set=open=>{li.classList.toggle('closed',!open);bar.setAttribute('aria-expanded',open)};
+      bar.onclick=()=>{const open=!opened.has(p.id);open?opened.add(p.id):opened.delete(p.id);set(open)};
+      li.className='mini';li.prepend(bar);set(opened.has(p.id));
     }
     return li;
   }));
@@ -337,13 +351,15 @@ const gh={token:'',repo:''},cache={players:{},badges:{}},subs={};
 const stored=()=>{try{return JSON.parse(localStorage.getItem('hiddenIds:'+location.pathname))||{}}catch(e){return{}}};
 const emit=c=>subs[c]?.({docs:Object.entries(c==='private'?stored():cache[c]).map(([id,d])=>({id,data:()=>d}))});
 async function api(path,opts={}){
-  const res=await fetch('https://api.github.com/repos/'+gh.repo+path,{...opts,cache:'no-store',headers:{Authorization:'Bearer '+gh.token,Accept:'application/vnd.github+json'}});
+  const res=await fetch('https://api.github.com/repos/'+gh.repo+path,{...opts,cache:'no-store',headers:{Authorization:'Bearer '+gh.token,Accept:opts.accept||'application/vnd.github+json'}});
   if(!res.ok)throw new Error(res.status);
   return res.json();
 }
 const b64=bytes=>{let t='';for(let i=0;i<bytes.length;i+=32768)t+=String.fromCharCode(...bytes.subarray(i,i+32768));return btoa(t)};
 async function readData(){
   const f=await api('/contents/data.json');
+  // GitHub omits the contents of files over 1 MB, so large lists are fetched raw.
+  if(!f.content)return{sha:f.sha,json:await api('/contents/data.json',{accept:'application/vnd.github.raw+json'})};
   return{sha:f.sha,json:JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(f.content.replace(/\s/g,'')),c=>c.charCodeAt(0))))};
 }
 let queue=Promise.resolve();

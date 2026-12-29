@@ -998,6 +998,40 @@
    "ttl": "",
    "team": "",
    "updated": 1798573416148
+  },
+  "pmy948bna": {
+   "name": "BLOOP",
+   "qpro": "images/my948a76e1fc.png",
+   "iidx": "****-****",
+   "area": "山形県",
+   "cls": "—",
+   "dan": 0,
+   "radar": 0,
+   "axes": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "insp": true,
+   "indp": false,
+   "spcls": "—",
+   "spdan": 0,
+   "spradar": 9.67,
+   "spaxes": [
+    4.21,
+    0.2,
+    3.7,
+    0.55,
+    1.01,
+    0
+   ],
+   "spttl": "",
+   "ttl": "",
+   "team": "",
+   "updated": 1798573511932
   }
  },
  "badges": {

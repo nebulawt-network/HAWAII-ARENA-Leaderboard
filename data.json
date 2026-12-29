@@ -964,6 +964,40 @@
    "indp": false,
    "iidx": "****-****",
    "updated": 1798573259707
+  },
+  "pmy9469qm": {
+   "name": "THOMAS",
+   "qpro": "images/my9468jiyo6w.png",
+   "iidx": "****-****",
+   "area": "アメリカ",
+   "cls": "—",
+   "dan": 0,
+   "radar": 0,
+   "axes": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "insp": true,
+   "indp": false,
+   "spcls": "—",
+   "spdan": 0,
+   "spradar": 160.28,
+   "spaxes": [
+    39.74,
+    18.68,
+    36.41,
+    13.17,
+    24.1,
+    28.18
+   ],
+   "spttl": "",
+   "ttl": "",
+   "team": "",
+   "updated": 1798573416148
   }
  },
  "badges": {

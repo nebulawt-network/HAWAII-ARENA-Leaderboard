@@ -778,6 +778,37 @@
    "ttl": "",
    "team": "",
    "updated": 1798573186602
+  },
+  "pmy942q6j0": {
+   "qpro": "",
+   "cls": "—",
+   "spcls": "—",
+   "dan": 0,
+   "spdan": 0,
+   "radar": 0,
+   "spradar": 56.36,
+   "name": "CATNRN",
+   "area": "アメリカ",
+   "axes": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "spaxes": [
+    19.28,
+    6.64,
+    17.61,
+    0.82,
+    11.29,
+    0.72
+   ],
+   "insp": true,
+   "indp": false,
+   "iidx": "****-****",
+   "updated": 1798573250834
   }
  },
  "badges": {

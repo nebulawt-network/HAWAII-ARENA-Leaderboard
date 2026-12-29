@@ -8,14 +8,31 @@
    "cls": "B3",
    "dan": 14,
    "radar": 605.92,
+   "axes": [
+    90.5,
+    99.06,
+    99.86,
+    108.89,
+    112.39,
+    95.22
+   ],
    "insp": true,
    "indp": true,
    "spcls": "A5",
    "spdan": 18,
    "spradar": 804.23,
+   "spaxes": [
+    128.53,
+    140.75,
+    132.13,
+    147.96,
+    130.77,
+    124.09
+   ],
    "spttl": "top",
    "ttl": "top",
-   "updated": 1798538005614
+   "team": "round1",
+   "updated": 1798542665142
   },
   "pmy8fgvkw": {
    "name": "KAZUUU",

@@ -741,6 +741,37 @@
    "indp": false,
    "iidx": "****-****",
    "updated": 1798573013490
+  },
+  "pmy93xodl1": {
+   "qpro": "",
+   "cls": "—",
+   "spcls": "—",
+   "dan": 0,
+   "spdan": 13,
+   "radar": 0,
+   "spradar": 244.15,
+   "name": "AH",
+   "area": "アメリカ",
+   "axes": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "spaxes": [
+    65.21,
+    68.44,
+    59.82,
+    12.93,
+    33.77,
+    3.98
+   ],
+   "insp": true,
+   "indp": false,
+   "iidx": "****-****",
+   "updated": 1798573015214
   }
  },
  "badges": {

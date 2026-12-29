@@ -169,6 +169,40 @@
    "ttl": "",
    "team": "",
    "updated": 1798545427416
+  },
+  "pmy8niy0m": {
+   "name": "SAYAKA",
+   "qpro": "",
+   "iidx": "****-****",
+   "area": "福島県",
+   "cls": "—",
+   "dan": 0,
+   "radar": 0,
+   "axes": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "insp": true,
+   "indp": false,
+   "spcls": "—",
+   "spdan": 0,
+   "spradar": 237.49,
+   "spaxes": [
+    62.94,
+    54.58,
+    58.06,
+    23.84,
+    38.07,
+    0
+   ],
+   "spttl": "",
+   "ttl": "",
+   "team": "",
+   "updated": 1798545454008
   }
  },
  "badges": {

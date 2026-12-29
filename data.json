@@ -1066,6 +1066,40 @@
    "ttl": "",
    "team": "",
    "updated": 1798573581651
+  },
+  "pmy94av58": {
+   "name": "WING",
+   "qpro": "",
+   "iidx": "****-****",
+   "area": "アメリカ",
+   "cls": "—",
+   "dan": 0,
+   "radar": 0,
+   "axes": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "insp": true,
+   "indp": false,
+   "spcls": "—",
+   "spdan": 0,
+   "spradar": 42.92,
+   "spaxes": [
+    15.49,
+    4.02,
+    14.94,
+    0.48,
+    6.36,
+    1.63
+   ],
+   "spttl": "",
+   "ttl": "",
+   "team": "",
+   "updated": 1798573630515
   }
  },
  "badges": {

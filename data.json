@@ -1168,6 +1168,40 @@
    "ttl": "",
    "team": "",
    "updated": 1798573703326
+  },
+  "pmy94dn45": {
+   "name": "VACCI",
+   "qpro": "images/my94dlkh0dal.png",
+   "iidx": "****-****",
+   "area": "アメリカ",
+   "cls": "—",
+   "dan": 0,
+   "radar": 0,
+   "axes": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "insp": true,
+   "indp": false,
+   "spcls": "—",
+   "spdan": 0,
+   "spradar": 197.5,
+   "spaxes": [
+    50.57,
+    38.38,
+    46.9,
+    25.36,
+    33.04,
+    3.25
+   ],
+   "spttl": "",
+   "ttl": "",
+   "team": "",
+   "updated": 1798573760076
   }
  },
  "badges": {

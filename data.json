@@ -647,15 +647,13 @@
    "updated": 1798572983466
   },
   "pmy93w3hr1": {
-   "qpro": "",
-   "cls": "—",
-   "spcls": "—",
-   "dan": 0,
-   "spdan": 0,
-   "radar": 0,
-   "spradar": 5.39,
    "name": "KRAZY",
+   "qpro": "images/my93ygnbgnmm.png",
+   "iidx": "****-****",
    "area": "アメリカ",
+   "cls": "—",
+   "dan": 0,
+   "radar": 0,
    "axes": [
     0,
     0,
@@ -664,6 +662,11 @@
     0,
     0
    ],
+   "insp": true,
+   "indp": false,
+   "spcls": "—",
+   "spdan": 0,
+   "spradar": 5.39,
    "spaxes": [
     2.3,
     0,
@@ -672,10 +675,10 @@
     0.68,
     0
    ],
-   "insp": true,
-   "indp": false,
-   "iidx": "****-****",
-   "updated": 1798572941492
+   "spttl": "",
+   "ttl": "",
+   "team": "",
+   "updated": 1798573053543
   },
   "pmy93w4xj2": {
    "name": "KEFRA",

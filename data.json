@@ -710,6 +710,37 @@
    "ttl": "",
    "team": "",
    "updated": 1798572958842
+  },
+  "pmy93xn1o0": {
+   "qpro": "",
+   "cls": "—",
+   "spcls": "—",
+   "dan": 0,
+   "spdan": 0,
+   "radar": 0,
+   "spradar": 4.59,
+   "name": "ERZ",
+   "area": "アメリカ",
+   "axes": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "spaxes": [
+    1.99,
+    0.18,
+    1.85,
+    0,
+    0.57,
+    0
+   ],
+   "insp": true,
+   "indp": false,
+   "iidx": "****-****",
+   "updated": 1798573013490
   }
  },
  "badges": {

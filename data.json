@@ -1614,6 +1614,37 @@
    "indp": true,
    "iidx": "****-****",
    "updated": 1798574070735
+  },
+  "pmy94kc4x6": {
+   "qpro": "",
+   "cls": "—",
+   "spcls": "—",
+   "dan": 0,
+   "spdan": 0,
+   "radar": 0,
+   "spradar": 3.72,
+   "name": "BALK",
+   "area": "ニュージーランド",
+   "axes": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "spaxes": [
+    1.66,
+    0.05,
+    1.58,
+    0,
+    0.43,
+    0
+   ],
+   "insp": true,
+   "indp": false,
+   "iidx": "****-****",
+   "updated": 1798574072441
   }
  },
  "badges": {

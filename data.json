@@ -1134,6 +1134,40 @@
    "ttl": "",
    "team": "",
    "updated": 1798573685438
+  },
+  "pmy94cfbs": {
+   "name": "AMURO!",
+   "qpro": "",
+   "iidx": "****-****",
+   "area": "Taiwan",
+   "cls": "—",
+   "dan": 0,
+   "radar": 0,
+   "axes": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "insp": true,
+   "indp": false,
+   "spcls": "—",
+   "spdan": 0,
+   "spradar": 7.92,
+   "spaxes": [
+    3.12,
+    0.01,
+    2.93,
+    0,
+    1.86,
+    0
+   ],
+   "spttl": "",
+   "ttl": "",
+   "team": "",
+   "updated": 1798573703326
   }
  },
  "badges": {

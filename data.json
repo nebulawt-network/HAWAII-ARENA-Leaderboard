@@ -1394,6 +1394,40 @@
    "indp": false,
    "iidx": "****-****",
    "updated": 1798573971147
+  },
+  "pmy94ivdr": {
+   "name": "MAHALO",
+   "qpro": "images/my94iua1kvgp.png",
+   "iidx": "****-****",
+   "area": "アメリカ",
+   "cls": "—",
+   "dan": 0,
+   "radar": 0,
+   "axes": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "insp": true,
+   "indp": false,
+   "spcls": "—",
+   "spdan": 0,
+   "spradar": 357.42,
+   "spaxes": [
+    74.96,
+    70.82,
+    67.59,
+    64.09,
+    76.58,
+    3.38
+   ],
+   "spttl": "",
+   "ttl": "",
+   "team": "",
+   "updated": 1798574004071
   }
  },
  "badges": {

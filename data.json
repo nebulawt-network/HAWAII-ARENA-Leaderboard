@@ -1459,6 +1459,37 @@
    "indp": false,
    "iidx": "****-****",
    "updated": 1798574061612
+  },
+  "pmy94k5h51": {
+   "qpro": "",
+   "cls": "—",
+   "spcls": "—",
+   "dan": 0,
+   "spdan": 0,
+   "radar": 0,
+   "spradar": 7.25,
+   "name": "SDEEEE",
+   "area": "アメリカ",
+   "axes": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "spaxes": [
+    2.8,
+    0.39,
+    2.71,
+    0,
+    1.35,
+    0
+   ],
+   "insp": true,
+   "indp": false,
+   "iidx": "****-****",
+   "updated": 1798574063810
   }
  },
  "badges": {

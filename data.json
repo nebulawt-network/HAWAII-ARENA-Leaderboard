@@ -67,40 +67,6 @@
    "ttl": "ranker",
    "team": "",
    "updated": 1798542793813
-  },
-  "pmy8lzuey": {
-   "name": "HALP.",
-   "qpro": "images/my8lzt2zqz1c.png",
-   "iidx": "HIDDEN",
-   "area": "アメリカ (America)",
-   "cls": "—",
-   "dan": 0,
-   "radar": 262.64,
-   "axes": [
-    66.76,
-    66.78,
-    65.59,
-    19.67,
-    38.1,
-    5.74
-   ],
-   "insp": true,
-   "indp": false,
-   "spcls": "—",
-   "spdan": 17,
-   "spradar": 667.12,
-   "spaxes": [
-    113.07,
-    117.27,
-    109.26,
-    130.71,
-    116.1,
-    80.71
-   ],
-   "spttl": "",
-   "ttl": "",
-   "team": "",
-   "updated": 1798542883258
   }
  },
  "badges": {

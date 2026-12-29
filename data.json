@@ -1490,6 +1490,37 @@
    "indp": false,
    "iidx": "****-****",
    "updated": 1798574063810
+  },
+  "pmy94k6rh2": {
+   "qpro": "",
+   "cls": "—",
+   "spcls": "—",
+   "dan": 0,
+   "spdan": 0,
+   "radar": 0,
+   "spradar": 105.97,
+   "name": "BACON",
+   "area": "富山県",
+   "axes": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "spaxes": [
+    33.11,
+    10.94,
+    30.78,
+    2.96,
+    21.72,
+    6.46
+   ],
+   "insp": true,
+   "indp": false,
+   "iidx": "****-****",
+   "updated": 1798574065478
   }
  },
  "badges": {

@@ -840,6 +840,37 @@
    "indp": false,
    "iidx": "****-****",
    "updated": 1798573252977
+  },
+  "pmy942t252": {
+   "qpro": "",
+   "cls": "—",
+   "spcls": "—",
+   "dan": 0,
+   "spdan": 0,
+   "radar": 0,
+   "spradar": 66.81,
+   "name": "KENNYP",
+   "area": "アメリカ",
+   "axes": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "spaxes": [
+    15.66,
+    14.65,
+    13.54,
+    2.8,
+    20.16,
+    0
+   ],
+   "insp": true,
+   "indp": false,
+   "iidx": "****-****",
+   "updated": 1798573254562
   }
  },
  "badges": {

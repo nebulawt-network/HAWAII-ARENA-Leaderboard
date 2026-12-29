@@ -543,6 +543,40 @@
    "ttl": "",
    "team": "",
    "updated": 1798572248247
+  },
+  "pmy93i7mr": {
+   "name": "OYAJI",
+   "qpro": "images/my93i66czmu9.png",
+   "iidx": "****-****",
+   "area": "沖縄県",
+   "cls": "—",
+   "dan": 0,
+   "radar": 0,
+   "axes": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "insp": true,
+   "indp": false,
+   "spcls": "—",
+   "spdan": 0,
+   "spradar": 175.32,
+   "spaxes": [
+    45.7,
+    36.55,
+    40.77,
+    14.57,
+    32.05,
+    5.68
+   ],
+   "spttl": "",
+   "ttl": "",
+   "team": "",
+   "updated": 1798572293670
   }
  },
  "badges": {

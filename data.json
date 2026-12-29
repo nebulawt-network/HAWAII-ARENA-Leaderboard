@@ -101,40 +101,6 @@
    "ttl": "",
    "team": "",
    "updated": 1798544079849
-  },
-  "pmy8msa3l": {
-   "name": "EXPIE",
-   "qpro": "",
-   "iidx": "****-****",
-   "area": "岡山県",
-   "cls": "—",
-   "dan": 0,
-   "radar": 0,
-   "axes": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "insp": true,
-   "indp": false,
-   "spcls": "—",
-   "spdan": 0,
-   "spradar": 147.75,
-   "spaxes": [
-    45.38,
-    31.26,
-    46.37,
-    4.44,
-    16.46,
-    3.84
-   ],
-   "spttl": "",
-   "ttl": "",
-   "team": "",
-   "updated": 1798544209954
   }
  },
  "badges": {

@@ -68,40 +68,6 @@
    "team": "",
    "updated": 1798544181076
   },
-  "pmy8m7vb0": {
-   "name": "HALP.",
-   "qpro": "images/my8m7u3ip59g.png",
-   "iidx": "****-****",
-   "area": "アメリカ",
-   "cls": "—",
-   "dan": 0,
-   "radar": 262.64,
-   "axes": [
-    66.76,
-    66.78,
-    65.59,
-    19.67,
-    38.1,
-    5.74
-   ],
-   "insp": true,
-   "indp": false,
-   "spcls": "—",
-   "spdan": 17,
-   "spradar": 667.12,
-   "spaxes": [
-    113.07,
-    117.27,
-    109.26,
-    130.71,
-    116.1,
-    80.71
-   ],
-   "spttl": "",
-   "ttl": "",
-   "team": "",
-   "updated": 1798544163437
-  },
   "pmy8maqt2": {
    "name": "BADBAD",
    "qpro": "images/my8mapgpbtg5.png",

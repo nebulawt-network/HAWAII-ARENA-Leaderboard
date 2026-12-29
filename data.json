@@ -1100,6 +1100,40 @@
    "ttl": "",
    "team": "",
    "updated": 1798573630515
+  },
+  "pmy94c1iw": {
+   "name": "MIATA!",
+   "qpro": "images/my94c023mg7n.png",
+   "iidx": "****-****",
+   "area": "オーストラリア",
+   "cls": "—",
+   "dan": 0,
+   "radar": 24.13,
+   "axes": [
+    8.52,
+    0.97,
+    9.27,
+    0.32,
+    5.05,
+    0
+   ],
+   "insp": true,
+   "indp": false,
+   "spcls": "—",
+   "spdan": 0,
+   "spradar": 158.24,
+   "spaxes": [
+    50.23,
+    34.19,
+    45.18,
+    1.81,
+    26.83,
+    0
+   ],
+   "spttl": "",
+   "ttl": "",
+   "team": "",
+   "updated": 1798573685438
   }
  },
  "badges": {

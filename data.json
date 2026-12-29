@@ -407,6 +407,40 @@
    "ttl": "",
    "team": "",
    "updated": 1798545696726
+  },
+  "pmy8noju4": {
+   "name": "BALLS",
+   "qpro": "images/my8noipyy1y7.png",
+   "iidx": "****-****",
+   "area": "山形県",
+   "cls": "—",
+   "dan": 0,
+   "radar": 0,
+   "axes": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "insp": true,
+   "indp": false,
+   "spcls": "D1",
+   "spdan": 13,
+   "spradar": 456.63,
+   "spaxes": [
+    79.13,
+    85.96,
+    72.04,
+    71.52,
+    98.98,
+    49
+   ],
+   "spttl": "",
+   "ttl": "",
+   "team": "",
+   "updated": 1798545715566
   }
  },
  "badges": {

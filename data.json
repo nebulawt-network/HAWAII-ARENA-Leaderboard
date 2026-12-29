@@ -3,8 +3,8 @@
   "pmy8dtxab": {
    "name": "JEKKA!",
    "qpro": "images/6cbc616c6d626cf37ec773a15d8372be.png",
-   "iidx": "HIDDEN",
-   "area": "埼玉県 (Saitama)",
+   "iidx": "****-****",
+   "area": "埼玉県",
    "cls": "B3",
    "dan": 14,
    "radar": 605.92,
@@ -32,7 +32,7 @@
    "spttl": "top",
    "ttl": "top",
    "team": "round1",
-   "updated": 1798542665142
+   "updated": 1798544170446
   },
   "pmy8fgvkw": {
    "name": "KAZUUU",

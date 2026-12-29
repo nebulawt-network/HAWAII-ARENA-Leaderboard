@@ -1583,6 +1583,37 @@
    "indp": false,
    "iidx": "****-****",
    "updated": 1798574068913
+  },
+  "pmy94katf5": {
+   "qpro": "",
+   "cls": "—",
+   "spcls": "—",
+   "dan": 0,
+   "spdan": 0,
+   "radar": 64.41,
+   "spradar": 0,
+   "name": "AZUKI",
+   "area": "アメリカ",
+   "axes": [
+    19.41,
+    11.43,
+    18.15,
+    3.25,
+    12.17,
+    0
+   ],
+   "spaxes": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "insp": false,
+   "indp": true,
+   "iidx": "****-****",
+   "updated": 1798574070735
   }
  },
  "badges": {

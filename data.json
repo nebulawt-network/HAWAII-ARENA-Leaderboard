@@ -1676,6 +1676,40 @@
    "indp": false,
    "iidx": "****-****",
    "updated": 1798574074223
+  },
+  "pmy94lgv8": {
+   "name": "BLAK3N",
+   "qpro": "images/my94lfcsenav.png",
+   "iidx": "****-****",
+   "area": "アメリカ",
+   "cls": "—",
+   "dan": 0,
+   "radar": 0,
+   "axes": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "insp": true,
+   "indp": true,
+   "spcls": "—",
+   "spdan": 8,
+   "spradar": 259.41,
+   "spaxes": [
+    57.78,
+    48.65,
+    55.25,
+    44.1,
+    43.73,
+    9.9
+   ],
+   "spttl": "",
+   "ttl": "",
+   "team": "",
+   "updated": 1798574125222
   }
  },
  "badges": {

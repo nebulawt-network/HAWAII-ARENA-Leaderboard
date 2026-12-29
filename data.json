@@ -1,5 +1,40 @@
 {
- "players": {},
+ "players": {
+  "pmy8newf0": {
+   "name": "JEKKA!",
+   "qpro": "images/my8neuvwyn2j.png",
+   "iidx": "5160-3990",
+   "area": "埼玉県",
+   "cls": "B3",
+   "dan": 14,
+   "radar": 605.92,
+   "axes": [
+    90.5,
+    99.06,
+    99.86,
+    108.89,
+    112.39,
+    95.22
+   ],
+   "insp": true,
+   "indp": true,
+   "spcls": "A5",
+   "spdan": 18,
+   "spradar": 804.23,
+   "spaxes": [
+    128.53,
+    140.75,
+    132.13,
+    147.96,
+    130.77,
+    124.09
+   ],
+   "spttl": "top",
+   "ttl": "top",
+   "team": "round1",
+   "updated": 1798545265308
+  }
+ },
  "badges": {
   "A1": {
    "asset": "images/cc9577a06a33e6ff42e04b810e7f1295.png"

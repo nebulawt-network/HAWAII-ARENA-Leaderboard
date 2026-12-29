@@ -339,6 +339,40 @@
    "ttl": "secret",
    "team": "",
    "updated": 1798545567352
+  },
+  "pmy8nmoc9": {
+   "name": "TSDRTS",
+   "qpro": "images/my8nmmp66z52.png",
+   "iidx": "****-****",
+   "area": "京都府",
+   "cls": "—",
+   "dan": 0,
+   "radar": 0,
+   "axes": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "insp": true,
+   "indp": false,
+   "spcls": "—",
+   "spdan": 0,
+   "spradar": 300.84,
+   "spaxes": [
+    62.69,
+    57.86,
+    63.14,
+    46.25,
+    55.04,
+    15.86
+   ],
+   "spttl": "",
+   "ttl": "",
+   "team": "",
+   "updated": 1798545628092
   }
  },
  "badges": {

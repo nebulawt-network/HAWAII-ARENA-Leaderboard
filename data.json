@@ -1332,6 +1332,37 @@
    "ttl": "",
    "team": "",
    "updated": 1798573914835
+  },
+  "pmy94hvay0": {
+   "qpro": "",
+   "cls": "—",
+   "spcls": "—",
+   "dan": 0,
+   "spdan": 0,
+   "radar": 0,
+   "spradar": 60.08,
+   "name": "AAAAAA",
+   "area": "アメリカ",
+   "axes": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "spaxes": [
+    16.86,
+    12.31,
+    15.06,
+    0,
+    7.61,
+    8.24
+   ],
+   "insp": true,
+   "indp": false,
+   "iidx": "****-****",
+   "updated": 1798573957317
   }
  },
  "badges": {

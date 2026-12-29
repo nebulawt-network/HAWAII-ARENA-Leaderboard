@@ -1,19 +1,21 @@
 {
  "players": {
   "pmy8dtxab": {
+   "name": "JEKKA!",
+   "qpro": "images/6cbc616c6d626cf37ec773a15d8372be.png",
+   "iidx": "****-****",
    "area": "埼玉県 (Saitama)",
    "cls": "B3",
    "dan": 14,
-   "iidx": "****-****",
-   "indp": true,
-   "insp": true,
-   "name": "JEKKA!",
-   "qpro": "images/6cbc616c6d626cf37ec773a15d8372be.png",
    "radar": 605.92,
+   "insp": true,
+   "indp": true,
    "spcls": "A5",
    "spdan": 18,
    "spradar": 804.23,
-   "updated": 1798529170349
+   "spttl": "top",
+   "ttl": "",
+   "updated": 1798536993726
   },
   "pmy8fgvkw": {
    "area": "アメリカ (America)",

@@ -33,6 +33,23 @@
    "spttl": "",
    "ttl": "ranker",
    "updated": 1798537201828
+  },
+  "pmy8j0sz8": {
+   "name": "ZYPH",
+   "qpro": "",
+   "iidx": "HIDDEN",
+   "area": "BMS",
+   "cls": "A1",
+   "dan": 19,
+   "radar": 0,
+   "insp": true,
+   "indp": true,
+   "spcls": "A1",
+   "spdan": 19,
+   "spradar": 0,
+   "spttl": "",
+   "ttl": "",
+   "updated": 1798537889204
   }
  },
  "badges": {

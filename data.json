@@ -105,8 +105,8 @@
   "pmy8maqt2": {
    "name": "BADBAD",
    "qpro": "images/my8mapgpbtg5.png",
-   "iidx": "HIDDEN",
-   "area": "アメリカ (America)",
+   "iidx": "****-****",
+   "area": "アメリカ",
    "cls": "—",
    "dan": 0,
    "radar": 0,
@@ -134,7 +134,7 @@
    "spttl": "",
    "ttl": "",
    "team": "",
-   "updated": 1798543391799
+   "updated": 1798544155304
   },
   "pmy8mh7xz": {
    "name": "RAISHU",

@@ -642,6 +642,37 @@
    "indp": false,
    "iidx": "****-****",
    "updated": 1798572939306
+  },
+  "pmy93w3hr1": {
+   "qpro": "",
+   "cls": "—",
+   "spcls": "—",
+   "dan": 0,
+   "spdan": 0,
+   "radar": 0,
+   "spradar": 5.39,
+   "name": "KRAZY",
+   "area": "アメリカ",
+   "axes": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "spaxes": [
+    2.3,
+    0,
+    2.41,
+    0,
+    0.68,
+    0
+   ],
+   "insp": true,
+   "indp": false,
+   "iidx": "****-****",
+   "updated": 1798572941492
   }
  },
  "badges": {

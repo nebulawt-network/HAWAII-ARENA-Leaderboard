@@ -1236,6 +1236,37 @@
    "ttl": "",
    "team": "",
    "updated": 1798573810052
+  },
+  "pmy94frur0": {
+   "qpro": "",
+   "cls": "—",
+   "spcls": "—",
+   "dan": 0,
+   "spdan": 0,
+   "radar": 0,
+   "spradar": 11.62,
+   "name": "CLOUD",
+   "area": "アメリカ",
+   "axes": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "spaxes": [
+    2.58,
+    1.05,
+    3.13,
+    0,
+    1.61,
+    3.25
+   ],
+   "insp": true,
+   "indp": false,
+   "iidx": "****-****",
+   "updated": 1798573859533
   }
  },
  "badges": {

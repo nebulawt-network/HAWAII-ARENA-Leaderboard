@@ -577,6 +577,40 @@
    "ttl": "",
    "team": "",
    "updated": 1798572293670
+  },
+  "pmy93j8w9": {
+   "name": "SHIGZ",
+   "qpro": "",
+   "iidx": "****-****",
+   "area": "アメリカ",
+   "cls": "—",
+   "dan": 0,
+   "radar": 0,
+   "axes": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "insp": true,
+   "indp": false,
+   "spcls": "B1",
+   "spdan": 15,
+   "spradar": 657.72,
+   "spaxes": [
+    112.64,
+    121.05,
+    109.82,
+    127.28,
+    124.21,
+    62.72
+   ],
+   "spttl": "",
+   "ttl": "",
+   "team": "",
+   "updated": 1798572341964
   }
  },
  "badges": {

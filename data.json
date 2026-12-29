@@ -1363,6 +1363,37 @@
    "indp": false,
    "iidx": "****-****",
    "updated": 1798573969374
+  },
+  "pmy94i5z81": {
+   "qpro": "",
+   "cls": "—",
+   "spcls": "—",
+   "dan": 0,
+   "spdan": 0,
+   "radar": 0,
+   "spradar": 208.12,
+   "name": "GODPO",
+   "area": "アメリカ",
+   "axes": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "spaxes": [
+    60.48,
+    59.35,
+    60.45,
+    1.42,
+    24.18,
+    2.24
+   ],
+   "insp": true,
+   "indp": false,
+   "iidx": "****-****",
+   "updated": 1798573971147
   }
  },
  "badges": {

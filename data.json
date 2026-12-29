@@ -933,6 +933,37 @@
    "indp": false,
    "iidx": "****-****",
    "updated": 1798573258066
+  },
+  "pmy942x165": {
+   "qpro": "",
+   "cls": "—",
+   "spcls": "—",
+   "dan": 0,
+   "spdan": 0,
+   "radar": 0,
+   "spradar": 0.98,
+   "name": "MSKII",
+   "area": "アメリカ",
+   "axes": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "spaxes": [
+    0.41,
+    0,
+    0.37,
+    0,
+    0.2,
+    0
+   ],
+   "insp": true,
+   "indp": false,
+   "iidx": "****-****",
+   "updated": 1798573259707
   }
  },
  "badges": {

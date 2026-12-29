@@ -203,6 +203,40 @@
    "ttl": "",
    "team": "",
    "updated": 1798545454008
+  },
+  "pmy8nj9gd": {
+   "name": "BELT",
+   "qpro": "",
+   "iidx": "****-****",
+   "area": "アメリカ",
+   "cls": "—",
+   "dan": 0,
+   "radar": 0,
+   "axes": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "insp": true,
+   "indp": false,
+   "spcls": "—",
+   "spdan": 0,
+   "spradar": 82.2,
+   "spaxes": [
+    24.77,
+    8.36,
+    25.09,
+    5.4,
+    17.06,
+    1.52
+   ],
+   "spttl": "",
+   "ttl": "",
+   "team": "",
+   "updated": 1798545468830
   }
  },
  "badges": {

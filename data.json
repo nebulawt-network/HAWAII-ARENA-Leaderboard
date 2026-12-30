@@ -4,16 +4,16 @@
    "name": "JEKKA!",
    "qpro": "images/my8neuvwyn2j.png",
    "iidx": "5160-3990",
-   "area": "埼玉県",
-   "cls": "B3",
-   "dan": 14,
-   "radar": 605.92,
+   "area": "Saitama Prefecture",
+   "cls": "B2",
+   "dan": 0,
+   "radar": 612.16,
    "axes": [
-    90.5,
-    99.06,
-    99.86,
-    108.89,
-    112.39,
+    90.95,
+    99.28,
+    100.94,
+    110.7,
+    115.07,
     95.22
    ],
    "insp": true,
@@ -32,7 +32,7 @@
    "spttl": "top",
    "ttl": "top",
    "team": "round1",
-   "updated": 1798545265308
+   "updated": 1798604369263
   },
   "pmy8ng6lb": {
    "name": "KAZUUU",

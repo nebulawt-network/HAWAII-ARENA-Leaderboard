@@ -38,17 +38,17 @@
    "name": "KAZUUU",
    "qpro": "images/my8ng56ve2h5.png",
    "iidx": "****-****",
-   "area": "America",
+   "area": "アメリカ",
    "cls": "B3",
    "dan": 15,
-   "radar": 505.8,
+   "radar": 513.25,
    "axes": [
-    88.47,
+    88.87,
     93.59,
-    83.33,
+    83.79,
     78.14,
     96.5,
-    65.77
+    72.36
    ],
    "insp": true,
    "indp": true,
@@ -64,9 +64,9 @@
     102.42
    ],
    "spttl": "",
-   "ttl": "ranker",
+   "ttl": "",
    "team": "",
-   "updated": 1798604366959
+   "updated": 1798716209836
   },
   "pmy8nh51k": {
    "name": "BADBAD",

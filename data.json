@@ -6,7 +6,7 @@
    "iidx": "5160-3990",
    "area": "Saitama Prefecture",
    "cls": "B2",
-   "dan": 0,
+   "dan": 14,
    "radar": 612.16,
    "axes": [
     90.95,
@@ -29,10 +29,10 @@
     130.77,
     124.09
    ],
-   "spttl": "top",
-   "ttl": "top",
+   "spttl": "",
+   "ttl": "",
    "team": "round1",
-   "updated": 1798604369263
+   "updated": 1798796426593
   },
   "pmy8ng6lb": {
    "name": "KAZUUU",
